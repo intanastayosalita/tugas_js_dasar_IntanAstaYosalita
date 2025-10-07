@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        
+        //2.menu bentuk
+        function bentuk() {
+  let pilihan = prompt("masukkan pilihan:");
+
+  if (pilihan == "1") {
+    let a = Number(prompt("Masukkan alas:"));
+    let t = Number(prompt("Masukkan tinggi:"));
+    alert("Luas Segitiga = " + (0.5 * a * t));
+
+  } else if (pilihan == "2") {
+    let r = Number(prompt("Masukkan jari-jari:"));
+    alert("Keliling Lingkaran = " + (2 * 22/7 * r));
+
+  } else if (pilihan == "3") {
+    let n = Number(prompt("Masukkan bilangan:"));
+    let prima = true;
+    if (n < 2) prima = false;
+    for (let i = 2; i <= Math.sqrt(n); i++) {
+      if (n % i == 0) prima = false;
+    }
+    alert(n + (prima ? " bilangan prima" : " bukan bilangan prima"));
+
+  } else {
+   alert("Pilihan tidak valid!");
+  }
+}
+bentuk();
+    </script>
+</body>
+</html>
